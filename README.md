@@ -8,7 +8,7 @@
 
 One Atlas for any app or website. The kit scans the app in a throwaway browser with sample data, saves every screen it can reach, taps every button to see where it goes, and shows it all in one page: a Lightbox of screens, a Map of how they link, step-by-step Flows, and notes you leave on any part of a screen. It belongs to no app: each app uses it through a small settings file of its own.
 
-**Works with the Prototype kit** (`imperialfox/prototype-kit`): the Atlas shows the real app; a prototype tries a change. Both write notes in the same format ([SHARED.md](SHARED.md), identical in both repos), and a prototype listed in the Atlas shows beside the real screen it changes.
+**Works with the Prototype kit** (`imperialfox/prototype-kit`): the Atlas shows the real app; a prototype tries a change. Both write notes in the same format ([SHARED.md](SHARED.md), identical in all three kits, the Parts kit included), and a prototype listed in the Atlas shows beside the real screen it changes.
 
 ## What's in it
 
@@ -257,7 +257,7 @@ Source: atlas · App: … · Scan: … · Kit 1.1.0
 | `atlas_kit/settings.py` | Reading a settings file, with the defaults |
 | `viewer.html` | The Atlas page (one file, for any app) |
 | `tests/` | Two made-up apps and the kit's tests |
-| `SHARED.md` | Devices, looks, text styles and note format v1, identical in the Prototype kit |
+| `SHARED.md` | Devices, looks, text styles and note format v1, identical in the Prototype kit and the Parts kit |
 | `HANDOFF.md` | Approvals and builds of each kit version |
 
 ## Tests

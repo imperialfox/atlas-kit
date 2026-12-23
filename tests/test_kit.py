@@ -36,8 +36,8 @@ from atlas_kit import engine, notes as NOTES, VERSION  # noqa: E402
 
 STATE = os.path.join(TESTS, 'apps', 'state')
 SITE = os.path.join(TESTS, 'apps', 'site')
-# SHARED.md as released in Prototype kit 1.1.0; both kits keep it identical
-SHARED_SHA = 'd9ab7d28a4f57bc5f15671ffacd02a5a95f27845c128a248f9a6a635ea04b0d0'
+# SHARED.md as released in Prototype kit 1.2.0; all three kits keep it identical
+SHARED_SHA = 'd34e5635fc3fe6a9a2c91606292d314ffedb32873ff3fb0a54b215e01f54c4b8'
 
 PASSED, FAILS = 0, []
 
@@ -85,7 +85,7 @@ def t_names():
 def t_shared():
     print('SHARED.md is the same as the Prototype kit’s')
     mine = open(os.path.join(KIT, 'SHARED.md'), 'rb').read()
-    ok(hashlib.sha256(mine).hexdigest() == SHARED_SHA, 'SHARED.md matches the one released in Prototype kit 1.1.0')
+    ok(hashlib.sha256(mine).hexdigest() == SHARED_SHA, 'SHARED.md matches the one released in Prototype kit 1.2.0')
     pk = prototype_kit()
     if pk:
         ok(open(os.path.join(pk, 'SHARED.md'), 'rb').read() == mine, 'SHARED.md is identical to ' + pk + '/SHARED.md')
